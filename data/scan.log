@@ -1,109 +1,109 @@
-Daily scan, Tue 2026-12-08 02:50 ET, closes through 2026-12-07 (Yahoo spark, daily closes only).
-Fetched 5,908 of 5,910 charts (2 failed or had no data). 1,420 passed the liquidity filter ($5+ and 1,000,000+ shares), 2 had under 30 days; 1,418 scanned.
-230 charts matched a setup: 101 20-day closing-high breakout, 27 bull flag, 42 reclaimed the 20-day average, 56 oversold (RSI under 30), 13 oversold bounce.
+Daily scan, Wed 2026-12-09 02:01 ET, closes through 2026-12-08 (Yahoo spark, daily closes only).
+Fetched 5,908 of 5,909 charts (1 failed or had no data). 1,380 passed the liquidity filter ($5+ and 1,000,000+ shares), 2 had under 30 days; 1,378 scanned.
+310 charts matched a setup: 133 20-day closing-high breakout, 37 bull flag, 81 reclaimed the 20-day average, 55 oversold (RSI under 30), 34 oversold bounce.
 Most traded first (price x volume):
-  META      $650.60  RSI  55.4  20-day closing-high breakout
-  MSFT      $458.57  RSI  32.4  oversold bounce
-  GOOG      $283.98  RSI  46.4  reclaimed the 20-day average
-  MSTR       $65.07  RSI  25.7  oversold (RSI under 30), oversold bounce
-  CSCO      $110.64  RSI  63.8  20-day closing-high breakout
-  MOD       $189.06  RSI  71.0  20-day closing-high breakout
-  MA        $674.55  RSI  63.5  20-day closing-high breakout
-  V         $433.56  RSI  62.1  20-day closing-high breakout
-  RBLX       $64.50  RSI  71.9  20-day closing-high breakout
-  COIN       $98.55  RSI  34.7  oversold bounce
-  NOW        $83.49  RSI  24.5  oversold (RSI under 30)
-  DIS       $132.94  RSI  74.7  20-day closing-high breakout
-  VZ         $48.72  RSI  65.5  20-day closing-high breakout
-  CRM       $180.21  RSI  29.2  oversold (RSI under 30)
-  INSM      $170.51  RSI  82.4  bull flag
-  REGN    $1,035.23  RSI  71.9  20-day closing-high breakout
-  CMCSA      $25.16  RSI  54.7  reclaimed the 20-day average
-  PG        $176.77  RSI  70.8  20-day closing-high breakout
-  S          $32.22  RSI  76.7  20-day closing-high breakout
-  COF       $177.74  RSI  30.9  oversold bounce
-  ABNB      $184.18  RSI  57.0  reclaimed the 20-day average
-  CHTR      $160.02  RSI  69.5  20-day closing-high breakout
-  TGT       $178.70  RSI  68.0  20-day closing-high breakout
-  ADP       $320.56  RSI  64.8  20-day closing-high breakout
-  WELL      $254.49  RSI  64.1  20-day closing-high breakout
-  BAH       $105.71  RSI  81.2  20-day closing-high breakout
-  ABT       $106.47  RSI  51.7  reclaimed the 20-day average
-  CRCL       $45.57  RSI  29.2  oversold (RSI under 30), oversold bounce
-  SPGI      $475.33  RSI  61.7  20-day closing-high breakout
-  AXON      $380.47  RSI  58.1  20-day closing-high breakout
-  HLT       $370.13  RSI  56.4  reclaimed the 20-day average
-  BMNR       $11.84  RSI  29.1  oversold (RSI under 30)
-  TEAM      $133.37  RSI  28.6  oversold (RSI under 30)
-  DG        $139.56  RSI  57.9  20-day closing-high breakout
-  ZTS        $83.32  RSI  56.1  reclaimed the 20-day average
-  EW        $107.88  RSI  68.1  20-day closing-high breakout
-  ALNY      $177.53  RSI  53.9  20-day closing-high breakout
-  SE         $70.66  RSI  44.3  reclaimed the 20-day average
-  CHYM       $36.13  RSI  69.8  20-day closing-high breakout
-  SN        $264.23  RSI  76.0  20-day closing-high breakout
-  BILL       $61.59  RSI  65.9  bull flag
-  ROIV       $45.93  RSI  68.8  bull flag
-  U          $50.45  RSI  55.7  reclaimed the 20-day average
-  FIVE      $192.53  RSI  29.8  oversold (RSI under 30)
-  DGX       $270.64  RSI  66.8  20-day closing-high breakout
-  GKOS      $270.14  RSI  71.9  20-day closing-high breakout
-  VIK       $100.10  RSI  60.7  bull flag
-  OMC        $94.44  RSI  68.7  20-day closing-high breakout
-  WSM       $188.98  RSI  26.0  oversold (RSI under 30)
-  CELH       $35.69  RSI  66.1  20-day closing-high breakout
-  UL         $67.64  RSI  60.1  20-day closing-high breakout
-  AWK       $159.00  RSI  68.9  20-day closing-high breakout
-  A         $184.95  RSI  59.8  20-day closing-high breakout
-  FOXA       $69.80  RSI  61.3  20-day closing-high breakout
-  CDW       $184.04  RSI  62.9  20-day closing-high breakout
-  SYF        $66.47  RSI  32.7  oversold bounce
-  DBX        $38.01  RSI  63.4  20-day closing-high breakout
-  MDLN       $39.70  RSI  55.2  reclaimed the 20-day average
-  COO        $61.77  RSI  53.1  reclaimed the 20-day average
-  SM         $31.74  RSI  51.2  reclaimed the 20-day average
-  ELAN       $28.02  RSI  69.4  20-day closing-high breakout
-  MAT        $14.78  RSI  52.2  reclaimed the 20-day average
-  INFY       $13.18  RSI  64.2  20-day closing-high breakout
-  ACM        $86.29  RSI  75.5  20-day closing-high breakout, bull flag
-  TKO       $210.28  RSI  70.1  20-day closing-high breakout
-  BR        $186.75  RSI  55.0  reclaimed the 20-day average
-  FHN        $21.08  RSI  28.6  oversold (RSI under 30)
-  CLX       $113.67  RSI  70.5  20-day closing-high breakout
-  MGNI       $30.25  RSI  68.4  20-day closing-high breakout
-  CCEP      $122.21  RSI  66.7  20-day closing-high breakout
-  CTVA        $8.01  RSI  27.4  oversold (RSI under 30)
-  FRO        $50.43  RSI  57.2  20-day closing-high breakout
-  JLHL        $9.42  RSI  72.6  20-day closing-high breakout, reclaimed the 20-day average
-  MMSI       $91.09  RSI  61.1  20-day closing-high breakout, reclaimed the 20-day average
-  TCOM       $42.19  RSI  54.6  reclaimed the 20-day average
-  BKV        $11.44  RSI  16.6  oversold (RSI under 30)
-  AHR        $62.28  RSI  69.6  20-day closing-high breakout
-  RH         $90.39  RSI  27.6  oversold (RSI under 30)
-  NTNX       $46.07  RSI  26.3  oversold (RSI under 30)
-  COGT       $38.47  RSI  66.0  bull flag
-  TRMB       $54.82  RSI  45.5  reclaimed the 20-day average
-  LIND       $40.43  RSI  66.5  bull flag
-  GSK        $52.19  RSI  61.8  20-day closing-high breakout
-  HLN         $9.80  RSI  63.3  20-day closing-high breakout
-  LFST       $14.63  RSI  57.4  20-day closing-high breakout
-  HDB        $28.49  RSI  69.6  bull flag
-  GTX        $22.21  RSI  54.1  20-day closing-high breakout
-  BIP        $47.73  RSI  70.5  bull flag
-  ASST       $10.30  RSI  25.4  oversold (RSI under 30)
-  SOLV       $87.98  RSI  54.5  reclaimed the 20-day average
-  SNY        $53.92  RSI  71.8  bull flag
-  BIDU       $63.82  RSI  33.7  oversold bounce
-  ATEN       $36.66  RSI  74.6  20-day closing-high breakout
-  LQDA       $62.90  RSI  69.2  20-day closing-high breakout
-  VEEA        $7.19  RSI  64.5  20-day closing-high breakout
-  WTRG       $48.03  RSI  69.4  20-day closing-high breakout
-  AG         $12.76  RSI  45.3  reclaimed the 20-day average
-  BMRN       $65.80  RSI  61.6  bull flag
-  SSB        $94.35  RSI  26.2  oversold (RSI under 30)
-  HIMS       $14.49  RSI  28.7  oversold (RSI under 30)
-  ... and 130 more in the watchlist (--show N for more).
-Wrote trader/watchlist.json (mode daily, 230 hits).
+  AAPL      $354.05  RSI  55.8  reclaimed the 20-day average
+  META      $660.62  RSI  57.5  20-day closing-high breakout
+  AMZN      $259.43  RSI  51.8  reclaimed the 20-day average
+  APP       $433.38  RSI  64.3  20-day closing-high breakout, reclaimed the 20-day average
+  PANW      $471.11  RSI  72.9  20-day closing-high breakout
+  CSCO      $117.01  RSI  69.7  20-day closing-high breakout
+  PLTR      $184.42  RSI  58.4  20-day closing-high breakout, bull flag
+  IBM       $286.19  RSI  73.0  20-day closing-high breakout
+  MSTR       $64.40  RSI  25.6  oversold (RSI under 30)
+  V         $437.47  RSI  64.5  20-day closing-high breakout
+  FTNT      $184.56  RSI  70.7  20-day closing-high breakout
+  SNOW      $298.28  RSI  52.8  reclaimed the 20-day average
+  SKHY      $127.75  RSI  47.6  reclaimed the 20-day average
+  DIS       $133.07  RSI  74.9  20-day closing-high breakout, bull flag
+  XOM       $162.74  RSI  45.7  reclaimed the 20-day average
+  KO         $97.05  RSI  56.4  reclaimed the 20-day average
+  ABBV      $290.91  RSI  53.5  reclaimed the 20-day average
+  CMCSA      $27.31  RSI  69.0  20-day closing-high breakout
+  SCHW       $94.17  RSI  55.0  20-day closing-high breakout, reclaimed the 20-day average
+  DDOG      $188.88  RSI  49.4  reclaimed the 20-day average
+  MA        $677.43  RSI  64.7  20-day closing-high breakout
+  MRNA      $256.68  RSI  60.9  bull flag
+  NOW        $86.17  RSI  30.4  oversold bounce
+  RBLX       $68.43  RSI  75.6  20-day closing-high breakout
+  REGN    $1,060.48  RSI  75.0  20-day closing-high breakout
+  AKAM      $113.62  RSI  71.1  20-day closing-high breakout
+  PG        $177.08  RSI  71.6  20-day closing-high breakout
+  CVX       $212.45  RSI  47.2  reclaimed the 20-day average
+  MOD       $204.57  RSI  74.5  20-day closing-high breakout
+  VZ         $49.03  RSI  67.2  20-day closing-high breakout
+  CHTR      $178.39  RSI  77.1  20-day closing-high breakout
+  VRSK      $210.90  RSI  60.4  reclaimed the 20-day average
+  CRM       $183.38  RSI  33.2  oversold bounce
+  HPE        $47.18  RSI  48.7  reclaimed the 20-day average
+  FFIV      $412.53  RSI  70.8  20-day closing-high breakout
+  CVNA       $77.50  RSI  63.1  20-day closing-high breakout
+  AXON      $397.42  RSI  62.5  20-day closing-high breakout
+  NDAQ      $116.02  RSI  72.0  20-day closing-high breakout
+  COF       $176.17  RSI  29.3  oversold (RSI under 30)
+  RKLB       $57.14  RSI  52.2  reclaimed the 20-day average
+  S          $33.68  RSI  79.0  20-day closing-high breakout
+  MAR       $432.09  RSI  65.7  20-day closing-high breakout
+  BAH       $109.20  RSI  83.2  20-day closing-high breakout
+  ICE       $181.10  RSI  64.5  20-day closing-high breakout
+  SPGI      $478.61  RSI  63.5  20-day closing-high breakout
+  ROST      $194.67  RSI  29.4  oversold (RSI under 30)
+  MDLZ       $67.01  RSI  56.3  reclaimed the 20-day average
+  TTWO      $237.24  RSI  61.0  bull flag
+  PDD        $89.15  RSI  62.4  20-day closing-high breakout
+  INSM      $170.77  RSI  82.4  bull flag
+  BMNR       $11.65  RSI  28.7  oversold (RSI under 30)
+  NTSK       $37.21  RSI  75.3  20-day closing-high breakout
+  OC        $131.22  RSI  63.6  20-day closing-high breakout
+  CBOE      $388.74  RSI  71.5  20-day closing-high breakout
+  TRGP      $314.63  RSI  63.2  20-day closing-high breakout
+  ADP       $321.71  RSI  65.7  20-day closing-high breakout
+  ATI       $203.75  RSI  61.9  20-day closing-high breakout, bull flag
+  CL         $99.05  RSI  55.9  reclaimed the 20-day average
+  ZM         $95.70  RSI  57.0  reclaimed the 20-day average
+  ROK       $394.23  RSI  46.8  reclaimed the 20-day average
+  CCL        $29.01  RSI  52.9  reclaimed the 20-day average
+  ESTC       $84.84  RSI  49.9  reclaimed the 20-day average
+  COR       $363.36  RSI  63.5  20-day closing-high breakout
+  NOK         $7.84  RSI  46.8  reclaimed the 20-day average
+  CHYM       $36.16  RSI  69.5  20-day closing-high breakout
+  NTRA      $313.85  RSI  46.2  reclaimed the 20-day average
+  SHEL       $99.52  RSI  55.5  20-day closing-high breakout
+  ITW       $284.55  RSI  52.9  reclaimed the 20-day average
+  RRX       $170.86  RSI  53.8  reclaimed the 20-day average
+  HBAN       $14.03  RSI  30.0  oversold (RSI under 30)
+  DOCU       $88.76  RSI  65.3  20-day closing-high breakout
+  HAS       $117.08  RSI  58.3  reclaimed the 20-day average
+  LYV       $192.35  RSI  68.0  20-day closing-high breakout
+  FOXA       $71.03  RSI  64.3  20-day closing-high breakout
+  ROIV       $46.60  RSI  70.5  bull flag
+  BR        $196.54  RSI  65.1  20-day closing-high breakout
+  ALNY      $178.15  RSI  54.4  20-day closing-high breakout
+  CRCL       $46.42  RSI  31.4  oversold bounce
+  OKE        $93.59  RSI  62.3  20-day closing-high breakout
+  TEAM      $139.53  RSI  36.5  oversold bounce
+  IBKR       $77.98  RSI  50.2  reclaimed the 20-day average
+  HSY       $183.56  RSI  61.7  20-day closing-high breakout
+  PAYC      $261.98  RSI  62.7  20-day closing-high breakout
+  IBN        $37.89  RSI  77.6  20-day closing-high breakout
+  FIVE      $194.74  RSI  31.8  oversold bounce
+  INFY       $13.54  RSI  68.9  20-day closing-high breakout
+  GH        $168.30  RSI  56.7  bull flag
+  TTD        $15.35  RSI  58.8  reclaimed the 20-day average
+  NTAP      $176.27  RSI  48.3  reclaimed the 20-day average
+  ECHO       $94.93  RSI  52.7  reclaimed the 20-day average
+  QLYS      $251.35  RSI  67.1  20-day closing-high breakout
+  LDOS      $142.33  RSI  64.5  20-day closing-high breakout
+  OMC        $94.92  RSI  69.8  20-day closing-high breakout
+  CCEP      $122.39  RSI  67.4  20-day closing-high breakout
+  CDW       $184.17  RSI  63.0  20-day closing-high breakout
+  WSM       $187.80  RSI  25.6  oversold (RSI under 30)
+  TPG        $47.85  RSI  51.2  reclaimed the 20-day average
+  MPLX       $59.09  RSI  62.6  20-day closing-high breakout
+  GEN        $32.81  RSI  66.8  20-day closing-high breakout
+  CPNG       $17.36  RSI  67.1  20-day closing-high breakout
+  ... and 210 more in the watchlist (--show N for more).
+Wrote trader/watchlist.json (mode daily, 310 hits).
 A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER.
-VIX ok 2026-12-07 23.260000228881836
+VIX ok 2026-12-08 21.829999923706055
 niveaux 120
