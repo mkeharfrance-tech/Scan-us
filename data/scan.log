@@ -1,109 +1,109 @@
-Daily scan, Tue 2026-12-15 11:11 ET, closes through 2026-12-14 (Yahoo spark, daily closes only).
-Fetched 5,905 of 5,905 charts. 415 passed the liquidity filter ($5+ and 1,000,000+ shares), 2 had under 30 days; 413 scanned.
-105 charts matched a setup: 19 20-day closing-high breakout, 21 bull flag, 11 reclaimed the 20-day average, 53 oversold (RSI under 30), 9 oversold bounce.
+Daily scan, Wed 2026-12-16 04:56 ET, closes through 2026-12-14 (Yahoo spark, daily closes only).
+Fetched 5,904 of 5,905 charts (1 failed or had no data). 1,534 passed the liquidity filter ($5+ and 1,000,000+ shares), 2 had under 30 days; 1,532 scanned.
+375 charts matched a setup: 61 20-day closing-high breakout, 80 bull flag, 57 reclaimed the 20-day average, 170 oversold (RSI under 30), 37 oversold bounce.
 Most traded first (price x volume):
-  SPCX      $146.95  RSI  58.1  20-day closing-high breakout
-  MSFT      $428.19  RSI  29.1  oversold (RSI under 30)
-  RYTM      $127.75  RSI  69.2  20-day closing-high breakout
+  SPCX      $146.95  RSI  58.0  20-day closing-high breakout
+  MSFT      $428.19  RSI  29.2  oversold (RSI under 30)
+  JPM       $294.09  RSI  25.3  oversold (RSI under 30)
+  CSCO      $119.01  RSI  67.3  bull flag
+  RYTM      $127.75  RSI  69.1  20-day closing-high breakout
+  BAC        $44.26  RSI  22.0  oversold (RSI under 30)
   SHOP      $164.23  RSI  62.9  20-day closing-high breakout
-  JPM       $294.09  RSI  25.2  oversold (RSI under 30)
-  MSTR       $59.05  RSI  27.1  oversold (RSI under 30)
-  CSCO      $119.01  RSI  67.2  bull flag
-  BAC        $44.26  RSI  21.9  oversold (RSI under 30)
-  ABSI       $10.28  RSI  53.5  bull flag
-  XOM       $151.23  RSI  28.8  oversold (RSI under 30)
-  DIS       $132.21  RSI  70.2  bull flag
-  BA        $151.17  RSI  29.5  oversold (RSI under 30)
-  CRM       $164.50  RSI  23.6  oversold (RSI under 30)
-  UBER       $60.23  RSI  27.9  oversold (RSI under 30)
-  RKLB       $56.92  RSI  51.8  bull flag
-  NOW        $77.99  RSI  27.0  oversold (RSI under 30), oversold bounce
-  CVX       $196.88  RSI  28.2  oversold (RSI under 30)
-  ANET      $189.23  RSI  51.0  bull flag
-  C         $106.32  RSI  27.6  oversold (RSI under 30)
-  TJX       $138.39  RSI  51.1  reclaimed the 20-day average
-  MCD       $287.52  RSI  65.6  20-day closing-high breakout
-  INSM      $170.47  RSI  81.1  bull flag
+  XOM       $151.23  RSI  29.0  oversold (RSI under 30)
+  APP       $431.93  RSI  61.1  bull flag
+  STX       $525.71  RSI  47.0  reclaimed the 20-day average
+  DIS       $132.21  RSI  70.1  bull flag
+  CVX       $196.88  RSI  28.3  oversold (RSI under 30)
+  MSTR       $59.05  RSI  27.3  oversold (RSI under 30)
+  UBER       $60.23  RSI  28.0  oversold (RSI under 30)
+  CRM       $164.50  RSI  23.7  oversold (RSI under 30)
+  ANET      $189.23  RSI  50.9  bull flag
+  BA        $151.17  RSI  29.6  oversold (RSI under 30)
+  AMGN      $474.83  RSI  56.3  bull flag
+  C         $106.32  RSI  27.7  oversold (RSI under 30)
+  TJX       $138.39  RSI  51.2  reclaimed the 20-day average
+  WFC        $73.94  RSI  24.3  oversold (RSI under 30)
+  NOW        $77.99  RSI  27.1  oversold (RSI under 30), oversold bounce
   DDOG      $176.00  RSI  45.2  reclaimed the 20-day average
-  COF       $168.14  RSI  22.2  oversold (RSI under 30)
-  WFC        $73.94  RSI  24.1  oversold (RSI under 30)
-  RBLX       $70.50  RSI  74.1  bull flag
-  COP       $125.27  RSI  29.6  oversold (RSI under 30)
-  KOD       $119.04  RSI  63.8  bull flag
-  LSCC      $153.72  RSI  69.3  20-day closing-high breakout
-  PLD       $127.13  RSI  49.5  reclaimed the 20-day average
-  RDDT       $94.11  RSI  39.4  bull flag
-  SLB        $42.68  RSI  28.1  oversold (RSI under 30)
-  BBIO       $90.62  RSI  66.0  bull flag
-  RKT        $15.71  RSI  61.9  20-day closing-high breakout
-  MET        $88.03  RSI  23.9  oversold (RSI under 30)
-  PCG        $14.43  RSI  58.3  reclaimed the 20-day average
-  AEE       $105.78  RSI  30.7  oversold bounce
-  OXY        $49.13  RSI  23.5  oversold (RSI under 30)
-  TFC        $41.16  RSI  21.2  oversold (RSI under 30)
-  USB        $51.39  RSI  22.9  oversold (RSI under 30)
-  HBAN       $12.83  RSI  22.5  oversold (RSI under 30), oversold bounce
-  CVNA       $78.21  RSI  62.1  20-day closing-high breakout
-  HSBC       $77.51  RSI  28.8  oversold (RSI under 30)
-  KEY        $17.59  RSI  23.3  oversold (RSI under 30)
-  PATH        $9.20  RSI  25.3  oversold (RSI under 30), oversold bounce
-  WMB        $69.60  RSI  48.6  reclaimed the 20-day average
-  UL         $65.94  RSI  51.4  reclaimed the 20-day average
-  PBR.A      $13.71  RSI  26.5  oversold (RSI under 30)
-  LYB        $46.69  RSI  20.3  oversold (RSI under 30)
-  SKYD        $7.74  RSI  61.5  20-day closing-high breakout
-  GME        $20.17  RSI  22.1  oversold (RSI under 30)
-  FITB       $45.67  RSI  23.3  oversold (RSI under 30)
-  PINS       $19.60  RSI  47.6  bull flag
-  HAL        $26.79  RSI  23.7  oversold (RSI under 30)
-  CFG        $53.77  RSI  22.3  oversold (RSI under 30)
-  FIS        $23.00  RSI  27.0  oversold (RSI under 30), oversold bounce
-  PBR        $15.42  RSI  26.1  oversold (RSI under 30)
-  EQNR       $36.42  RSI  28.0  oversold (RSI under 30)
-  EQH        $46.57  RSI  26.4  oversold (RSI under 30)
-  RH         $58.07  RSI  16.4  oversold (RSI under 30)
-  CHWY       $27.56  RSI  75.3  20-day closing-high breakout
+  MCD       $287.52  RSI  65.7  20-day closing-high breakout
+  LNG       $314.00  RSI  53.8  reclaimed the 20-day average
+  COF       $168.14  RSI  22.3  oversold (RSI under 30)
+  RKLB       $56.92  RSI  51.8  bull flag
+  INSM      $170.47  RSI  80.9  bull flag
+  COP       $125.27  RSI  29.9  oversold (RSI under 30)
   PRM        $31.50  RSI  57.9  reclaimed the 20-day average
-  CPNG       $17.47  RSI  65.7  bull flag
-  PPL        $32.56  RSI  25.0  oversold (RSI under 30)
-  DOW        $25.48  RSI  24.0  oversold (RSI under 30)
-  RF         $23.93  RSI  20.9  oversold (RSI under 30)
-  TME        $10.50  RSI  66.9  bull flag
-  KMTS       $28.61  RSI  54.6  reclaimed the 20-day average
-  M          $18.49  RSI  29.2  oversold (RSI under 30), oversold bounce
-  HIMS       $12.05  RSI  22.1  oversold (RSI under 30)
-  SNAP        $5.37  RSI  49.4  bull flag
-  APA        $39.61  RSI  29.4  oversold (RSI under 30)
-  PR         $19.05  RSI  27.1  oversold (RSI under 30)
-  CRBG       $30.15  RSI  26.0  oversold (RSI under 30)
-  CELH       $34.53  RSI  58.2  bull flag
-  FIGR       $26.73  RSI  53.2  reclaimed the 20-day average
-  LFTO       $27.91  RSI  67.5  20-day closing-high breakout
-  FHN        $20.10  RSI  23.9  oversold (RSI under 30)
-  FHB        $21.26  RSI  21.1  oversold (RSI under 30)
-  ASST        $8.34  RSI  24.2  oversold (RSI under 30)
-  KODK        $9.17  RSI  63.8  20-day closing-high breakout
-  AGLT       $10.77  RSI  63.9  20-day closing-high breakout
-  MOS        $20.87  RSI  50.3  bull flag, reclaimed the 20-day average
-  MMED       $20.08  RSI  59.3  20-day closing-high breakout, bull flag
-  HRL        $18.81  RSI  30.9  oversold bounce
-  ONB        $20.83  RSI  18.3  oversold (RSI under 30)
-  VLY        $11.98  RSI  23.7  oversold (RSI under 30)
-  MDU        $17.67  RSI  32.1  oversold bounce
-  XERS       $19.18  RSI  73.2  20-day closing-high breakout
-  AVTR       $13.11  RSI  28.5  oversold (RSI under 30)
-  CTVA        $7.77  RSI  29.5  oversold (RSI under 30), oversold bounce
-  FNB        $15.04  RSI  20.0  oversold (RSI under 30)
-  CRGY        $9.07  RSI  24.2  oversold (RSI under 30)
-  ARR        $12.23  RSI  55.5  20-day closing-high breakout
-  FLG         $9.11  RSI  26.3  oversold (RSI under 30)
-  WEN         $9.67  RSI  69.3  bull flag
-  FFTT        $6.50  RSI  81.6  20-day closing-high breakout
-  QFIN        $6.42  RSI  70.7  20-day closing-high breakout
-  IOVA        $6.30  RSI  29.4  oversold (RSI under 30)
-  ORC         $5.29  RSI  65.2  20-day closing-high breakout
-  ... and 5 more in the watchlist (--show N for more).
-Wrote trader/watchlist.json (mode daily, 105 hits).
+  ABSI       $10.28  RSI  53.5  bull flag
+  HWM       $237.61  RSI  60.8  20-day closing-high breakout
+  SPOT      $619.63  RSI  52.5  bull flag
+  RBLX       $70.50  RSI  74.3  bull flag
+  ROST      $192.96  RSI  31.3  oversold bounce
+  CDNS      $305.74  RSI  49.3  reclaimed the 20-day average
+  LSCC      $153.72  RSI  69.3  20-day closing-high breakout
+  PPL        $32.56  RSI  24.9  oversold (RSI under 30)
+  SLB        $42.68  RSI  28.2  oversold (RSI under 30)
+  PCG        $14.43  RSI  58.2  reclaimed the 20-day average
+  PLD       $127.13  RSI  49.6  reclaimed the 20-day average
+  RKT        $15.71  RSI  62.0  20-day closing-high breakout
+  CVNA       $78.21  RSI  62.1  20-day closing-high breakout
+  CI        $255.42  RSI  28.3  oversold (RSI under 30)
+  HBAN       $12.83  RSI  22.7  oversold (RSI under 30), oversold bounce
+  WMB        $69.60  RSI  48.7  reclaimed the 20-day average
+  USB        $51.39  RSI  23.1  oversold (RSI under 30)
+  MET        $88.03  RSI  23.9  oversold (RSI under 30)
+  VST       $127.60  RSI  47.1  reclaimed the 20-day average
+  TFC        $41.16  RSI  21.3  oversold (RSI under 30)
+  DASH      $172.40  RSI  49.6  bull flag
+  HAL        $26.79  RSI  23.8  oversold (RSI under 30)
+  PATH        $9.20  RSI  25.4  oversold (RSI under 30), oversold bounce
+  OXY        $49.13  RSI  23.8  oversold (RSI under 30)
+  PNC       $193.50  RSI  21.3  oversold (RSI under 30)
+  RDDT       $94.11  RSI  39.5  bull flag
+  KEYS      $303.38  RSI  53.4  20-day closing-high breakout
+  TEAM      $124.12  RSI  29.0  oversold (RSI under 30), oversold bounce
+  KOD       $119.04  RSI  63.9  bull flag
+  KEY        $17.59  RSI  23.5  oversold (RSI under 30)
+  EOG       $138.49  RSI  30.0  oversold (RSI under 30)
+  SHEL       $89.88  RSI  29.8  oversold (RSI under 30)
+  AFL       $112.19  RSI  22.8  oversold (RSI under 30)
+  BIIB      $300.32  RSI  68.0  bull flag
+  HUBS      $171.45  RSI  33.2  oversold bounce
+  FITB       $45.67  RSI  23.5  oversold (RSI under 30)
+  RF         $23.93  RSI  21.1  oversold (RSI under 30)
+  AEE       $105.78  RSI  30.7  oversold bounce
+  CFG        $53.77  RSI  22.4  oversold (RSI under 30)
+  OTIS       $69.82  RSI  29.5  oversold (RSI under 30)
+  LYB        $46.69  RSI  20.3  oversold (RSI under 30)
+  BBIO       $90.62  RSI  66.0  bull flag
+  YUM       $170.50  RSI  67.6  20-day closing-high breakout
+  O          $59.14  RSI  52.2  reclaimed the 20-day average
+  FIS        $23.00  RSI  27.0  oversold (RSI under 30), oversold bounce
+  NRG        $99.85  RSI  53.3  bull flag
+  FOXA       $69.59  RSI  57.4  bull flag
+  PFG        $94.12  RSI  30.8  oversold bounce
+  CHTR      $174.55  RSI  69.6  bull flag
+  CHWY       $27.56  RSI  75.3  20-day closing-high breakout
+  WSM       $179.60  RSI  23.7  oversold (RSI under 30)
+  SYF        $61.55  RSI  20.8  oversold (RSI under 30)
+  TROW       $94.91  RSI  29.5  oversold (RSI under 30)
+  PR         $19.05  RSI  27.3  oversold (RSI under 30)
+  ICLR      $199.01  RSI  48.3  bull flag
+  AIG        $73.95  RSI  29.5  oversold (RSI under 30)
+  INCY      $123.46  RSI  57.8  reclaimed the 20-day average
+  PBR        $15.42  RSI  26.4  oversold (RSI under 30)
+  P         $107.22  RSI  48.5  reclaimed the 20-day average
+  PTC       $196.45  RSI  65.7  reclaimed the 20-day average
+  TKO       $218.98  RSI  71.6  20-day closing-high breakout, bull flag
+  PINS       $19.60  RSI  47.6  bull flag
+  LPLA      $245.52  RSI  27.1  oversold (RSI under 30)
+  QSR        $79.59  RSI  60.3  bull flag
+  HIG       $124.66  RSI  26.6  oversold (RSI under 30)
+  RH         $58.07  RSI  16.4  oversold (RSI under 30)
+  CPNG       $17.47  RSI  65.8  bull flag
+  OVV        $54.63  RSI  25.8  oversold (RSI under 30)
+  FE         $44.35  RSI  27.8  oversold (RSI under 30)
+  DOW        $25.48  RSI  23.9  oversold (RSI under 30)
+  ... and 275 more in the watchlist (--show N for more).
+Wrote trader/watchlist.json (mode daily, 375 hits).
 A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER.
-VIX ok 2026-12-15 25.420000076293945
-niveaux 105
+VIX ok 2026-12-16 24.229999542236328
+niveaux 120
